@@ -6,7 +6,7 @@
 export const profile = {
   name: 'Prakriti Maiti',
   firstName: 'Prakriti',
-  title: 'Advanced Software Developer',
+  title: 'AI Software Engineer',
   company: 'Amdocs',
   location: 'Gurugram, India',
   photo: './prakriti.jpg',
@@ -50,7 +50,7 @@ export const navLinks = [
 
 export const about = {
   paragraphs: [
-    'I am an Advanced Software Developer at Amdocs, based in Gurugram. Most of what I do sits close to data: designing and building end-to-end ETL processes that move and reshape large volumes of it for telecom and business support platforms, then keeping those pipelines fast and predictable once they are carrying real production load.',
+    'I am an AI Software Engineer at Amdocs, based in Gurugram. I got here by moving up from Associate Software Developer through Software Developer and Advanced Software Developer. Most of what I do sits close to data: designing and building end-to-end ETL processes that move and reshape large volumes of it for telecom and business support platforms, then keeping those pipelines fast and predictable once they are carrying real production load.',
     'I started here as an Associate Software Developer, and a fair bit of what I know came from being on support rotations and debugging things that broke at inconvenient hours. That experience shaped how I build now. I would rather spend an extra day on error handling and observability than explain a silent data mismatch three weeks later.',
     'The newer thread in my work is applied AI. I have been using GenAI and agentic tooling inside our development workflow, and I am genuinely interested in it, but I try to stay practical about it. It is useful when it removes repetitive work and gives you something you can verify. Outside of that, I am usually reading up on data engineering or chipping away at a side project.'
   ],
@@ -63,7 +63,7 @@ export const about = {
     'Process Automation'
   ],
   quickFacts: [
-    { label: 'Currently', value: 'Advanced Software Developer at Amdocs' },
+    { label: 'Currently', value: 'AI Software Engineer at Amdocs' },
     { label: 'Based in', value: 'Gurugram, India' },
     { label: 'Working on', value: 'Large-scale ETL pipelines and applied AI' },
     { label: 'Coding practice', value: '1,755+ days solving daily, still going' }
@@ -72,10 +72,23 @@ export const about = {
 
 export const experience = [
   {
+    role: 'AI Software Engineer',
+    company: 'Amdocs',
+    period: 'Oct 2026 - Present',
+    current: true,
+    summary:
+      'Moved into a role focused on applying AI and agentic tooling to enterprise software delivery, building on the data pipeline work from the previous roles.',
+    points: [
+      'Apply GenAI and agentic AI to real engineering workflows, measuring what actually saves time and keeping outputs verifiable.',
+      'Continue to own large-scale ETL and data pipeline work, bringing AI-assisted development into that delivery.',
+      'Share practical AI tooling and lessons with the team, so others can get useful results out of it.'
+    ],
+    tech: ['Python', 'GenAI', 'Agentic AI', 'ETL', 'Automation']
+  },
+  {
     role: 'Advanced Software Developer',
     company: 'Amdocs',
-    period: 'Jan 2026 - Present',
-    current: true,
+    period: 'Jan 2026 - Oct 2026',
     summary:
       'Leading the design of large-scale data pipelines and pushing AI and automation into how the team actually works.',
     points: [
@@ -286,7 +299,7 @@ export const certifications = [
     title: 'Promoted to Advanced Software Developer',
     issuer: 'Amdocs',
     description:
-      'Two promotions within the engineering track, from Associate Software Developer through to Advanced Software Developer.'
+      'Three promotions within the engineering track, from Associate Software Developer through Advanced Software Developer to AI Software Engineer.'
   },
   {
     title: 'Ongoing Learning in AI, Data & Cloud',
@@ -326,6 +339,12 @@ export const timeline = [
     title: 'Promoted to Advanced Software Developer',
     detail:
       'Now leading pipeline design at scale and driving AI and automation adoption across the team.'
+  },
+  {
+    year: 'Oct 2026',
+    title: 'Promoted to AI Software Engineer',
+    detail:
+      'Moved into a role focused on applying GenAI and agentic AI to enterprise software delivery.'
   },
   {
     year: 'Now',

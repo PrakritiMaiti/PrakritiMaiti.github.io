@@ -9,7 +9,7 @@ export default function Experience() {
     <Section id="experience">
       <SectionHeading
         title="Experience"
-        subtitle="Four years at Amdocs, moving from Associate to Advanced Software Developer, with the work shifting steadily towards large-scale data."
+        subtitle="Progression at Amdocs from Associate Software Developer to AI Software Engineer, with the work shifting steadily towards large-scale data and applied AI."
       />
 
       <div className="mt-12 space-y-6">
